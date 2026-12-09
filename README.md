@@ -8,11 +8,11 @@
 
 ## Download
 
-**[⬇ Download XCloud 1.0.0 (latest)](https://github.com/jjosh1001/xcloud-app/releases/latest)**
+**[⬇ Download XCloud 1.0.1 (latest)](https://github.com/jjosh1001/xcloud-app/releases/latest)**
 
 | File | Size | SHA-256 |
 |---|---|---|
-| `XCloud_Setup_review.exe` | 111.5 MB | `74c46f865bed3effa47a6ddaaa6078e3712c7f0812e105925347526e3c1b823b` |
+| `XCloud_Setup_review.exe` | 111.5 MB | `45ecb2f6c1188588caa9813c31cc9ca025ec31e72d84c452fa38b0f809d18ded` |
 
 ## About
 
